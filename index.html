@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PKK Kelas XII TKJ: Pengujian dan Pengembangan Usaha</title>
+    <!-- Memuat Tailwind CSS CDN untuk styling yang cepat dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Menggunakan font Inter untuk tampilan yang bersih dan modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Mengatur font default menjadi Inter */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Style untuk tab aktif */
+        .tab-button.active {
+            background-color: #4f46e5; /* indigo-600 */
+            color: #ffffff;
+            font-weight: 600;
+            border-bottom: 4px solid #818cf8; /* indigo-300 */
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen p-4 md:p-8">
+
+    <div class="max-w-6xl mx-auto">
+        <!-- Header Utama -->
+        <header class="text-center bg-white p-6 rounded-2xl shadow-xl mb-8">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-2">PRODUK KREATIF & KEWIRAUSAHAAN (PKK)</h1>
+            <p class="text-xl text-indigo-600 font-medium">Kelas XII TKJ: Pasca Strategi Pemasaran</p>
+            <p class="text-sm text-gray-500 mt-2">Fokus: Pengujian Produk TIK dan Rencana Pengembangan Usaha</p>
+        </header>
+
+        <!-- Bagian Navigasi (Tabs) -->
+        <nav class="bg-gray-50 p-2 rounded-xl shadow-lg flex flex-col sm:flex-row mb-6 overflow-hidden">
+            <button class="tab-button active flex-1 py-3 px-4 text-gray-700 hover:bg-indigo-50 transition duration-300 rounded-lg text-sm sm:text-base" onclick="switchTab('pengujian')">
+                1. Pengujian Produk/Jasa TIK
+            </button>
+            <button class="tab-button flex-1 py-3 px-4 text-gray-700 hover:bg-indigo-50 transition duration-300 rounded-lg text-sm sm:text-base" onclick="switchTab('evaluasi')">
+                2. Evaluasi Pemasaran & Penjualan
+            </button>
+            <button class="tab-button flex-1 py-3 px-4 text-gray-700 hover:bg-indigo-50 transition duration-300 rounded-lg text-sm sm:text-base" onclick="switchTab('pengembangan')">
+                3. Pengembangan & Peningkatan Usaha
+            </button>
+        </nav>
+
+        <!-- Konten Utama (Tab Content) -->
+        <div id="content-area">
+
+            <!-- TAB 1: Pengujian Produk/Jasa TIK -->
+            <div id="pengujian" class="tab-content p-6 bg-white rounded-2xl shadow-xl">
+                <h2 class="text-2xl font-bold text-indigo-700 mb-4 border-b pb-2">1. Pengujian Kesesuaian Fungsi Produk/Jasa TIK</h2>
+                
+                <div class="space-y-6">
+                    <!-- Sub-Materi 1.1: Tujuan Pengujian -->
+                    <div class="bg-indigo-50 p-4 rounded-xl">
+                        <h3 class="font-semibold text-lg text-indigo-800 mb-2">Tujuan Kritis Pengujian Produk TIK</h3>
+                        <p class="text-gray-700">Setelah strategi pemasaran dirancang, produk TIK (aplikasi, jaringan, layanan) harus diuji untuk memastikan:</p>
+                        <ul class="list-disc list-inside mt-2 ml-4 text-gray-600 space-y-1">
+                            <li><strong class="text-red-600">Validasi Pasar:</strong> Apakah produk benar-benar menyelesaikan masalah pengguna.</li>
+                            <li><strong class="text-red-600">Pencarian *Bug*:</strong> Mengidentifikasi dan memperbaiki kesalahan kode atau fungsi.</li>
+                            <li><strong class="text-red-600">Pengukuran Kinerja:</strong> Menguji kecepatan, stabilitas, dan skalabilitas (misalnya: apakah server mampu menampung 1000 pengguna bersamaan).</li>
+                        </ul>
+                    </div>
+
+                    <!-- Sub-Materi 1.2: Jenis Pengujian Khas TKJ -->
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="bg-white p-4 rounded-xl border border-gray-200 shadow">
+                            <h4 class="font-bold text-gray-800 mb-2">Pengujian Fungsional & Usabilitas</h4>
+                            <p class="text-sm text-gray-600">Memastikan setiap fitur (misalnya, tombol *login*, filter data) berjalan sesuai spesifikasi dan **mudah digunakan** oleh target pasar.</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-gray-200 shadow">
+                            <h4 class="font-bold text-gray-800 mb-2">Pengujian Kinerja & Keamanan</h4>
+                            <p class="text-sm text-gray-600">Menguji beban sistem (**Load Testing**) dan memastikan tidak ada kerentanan (misalnya, *SQL Injection* atau *Cross-Site Scripting*).</p>
+                        </div>
+                    </div>
+
+                    <!-- Sub-Materi 1.3: Metode Praktis (Alpha & Beta Testing) -->
+                    <div class="bg-gray-100 p-4 rounded-xl border border-indigo-300">
+                        <h3 class="font-semibold text-lg text-indigo-800 mb-2">Langkah Praktik: Alpha dan Beta Testing</h3>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-indigo-500 font-bold text-xl">A</span>
+                            <div>
+                                <strong class="text-gray-900">Alpha Testing:</strong> Pengujian Internal oleh tim pengembang/kelompok sendiri. Fokus pada fungsi dasar dan perbaikan cepat.
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3 mt-2">
+                            <span class="text-indigo-500 font-bold text-xl">B</span>
+                            <div>
+                                <strong class="text-gray-900">Beta Testing:</strong> Pengujian oleh pengguna nyata/calon pelanggan dalam kondisi riil. Feedback dikumpulkan untuk penyempurnaan akhir.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: Evaluasi Pemasaran & Penjualan -->
+            <div id="evaluasi" class="tab-content hidden p-6 bg-white rounded-2xl shadow-xl">
+                <h2 class="text-2xl font-bold text-indigo-700 mb-4 border-b pb-2">2. Evaluasi Hasil Pemasaran & Penjualan Awal</h2>
+                
+                <div class="space-y-6">
+                    <!-- Sub-Materi 2.1: Indikator Keberhasilan Utama (KPI) -->
+                    <div class="bg-yellow-50 p-4 rounded-xl border border-yellow-300">
+                        <h3 class="font-semibold text-lg text-yellow-800 mb-2">Mengukur Kinerja Pemasaran (KPI)</h3>
+                        <p class="text-gray-700">Kita harus tahu apakah usaha promosi kita menghasilkan keuntungan. KPI yang wajib diukur:</p>
+                        <ul class="list-disc list-inside mt-2 ml-4 text-gray-600 space-y-1">
+                            <li><strong>Tingkat Konversi (*Conversion Rate*):</strong> Persentase pengunjung website/iklan yang menjadi pelanggan.</li>
+                            <li><strong>Biaya Akuisisi Pelanggan (CAC):</strong> Total biaya pemasaran dibagi jumlah pelanggan baru. (CAC harus lebih kecil dari keuntungan!).</li>
+                            <li><strong>Retensi Pelanggan:</strong> Kemampuan bisnis mempertahankan pelanggan dari waktu ke waktu (sangat penting untuk jasa TIK langganan bulanan).</li>
+                        </ul>
+                    </div>
+
+                    <!-- Sub-Materi 2.2: Analisis Umpan Balik (Feedback) -->
+                    <div class="bg-white p-4 rounded-xl border border-gray-200 shadow">
+                        <h4 class="font-bold text-gray-800 mb-2">Analisis Umpan Balik Konsumen</h4>
+                        <p class="text-sm text-gray-600">Umpan balik membantu memahami kelemahan dan peluang. Sumber data TIK:</p>
+                        <ul class="list-disc list-inside mt-2 ml-4 text-gray-600 space-y-1 text-sm">
+                            <li>**Analitik Web:** Menggunakan Google Analytics untuk melihat perilaku pengguna di platform kita.</li>
+                            <li>**Survei:** Mengirimkan kuesioner singkat kepada pengguna awal.</li>
+                            <li>**Ulasan:** Memantau ulasan di Play Store, App Store, atau media sosial.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Sub-Materi 2.3: Analisis SWOT -->
+                    <div class="bg-gray-100 p-4 rounded-xl border border-yellow-300">
+                        <h3 class="font-semibold text-lg text-yellow-800 mb-2">Analisis SWOT Pasca Penjualan</h3>
+                        <p class="text-gray-700 text-sm">Gunakan hasil pengujian dan evaluasi pemasaran untuk mengisi matriks SWOT. Ini menentukan langkah berikutnya.</p>
+                        <table class="w-full mt-3 text-sm border-collapse">
+                            <thead>
+                                <tr class="bg-yellow-200">
+                                    <th class="border p-2">Internal</th>
+                                    <th class="border p-2">Eksternal</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="border p-2"><strong>Strength (Kekuatan)</strong> & <strong>Weakness (Kelemahan)</strong></td>
+                                    <td class="border p-2"><strong>Opportunity (Peluang)</strong> & <strong>Threat (Ancaman)</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 3: Pengembangan dan Peningkatan Usaha -->
+            <div id="pengembangan" class="tab-content hidden p-6 bg-white rounded-2xl shadow-xl">
+                <h2 class="text-2xl font-bold text-indigo-700 mb-4 border-b pb-2">3. Pengembangan dan Peningkatan Usaha</h2>
+                
+                <div class="space-y-6">
+                    <!-- Sub-Materi 3.1: Strategi Pertumbuhan -->
+                    <div class="bg-green-50 p-4 rounded-xl border border-green-300">
+                        <h3 class="font-semibold text-lg text-green-800 mb-2">Strategi Kunci Pertumbuhan Bisnis TIK</h3>
+                        <p class="text-gray-700">Bagaimana cara memperbesar usaha setelah produk teruji dan laku?</p>
+                        <ul class="list-disc list-inside mt-2 ml-4 text-gray-600 space-y-1">
+                            <li><strong class="text-green-600">Diversifikasi Produk:</strong> Menambahkan fitur baru atau produk TIK terkait (misalnya, dari Jasa Instalasi Jaringan ke Jasa Audit Keamanan Jaringan).</li>
+                            <li><strong class="text-green-600">Ekspansi Pasar:</strong> Menargetkan segmen pelanggan baru atau wilayah baru (misalnya, dari layanan sekolah ke layanan UMKM).</li>
+                            <li><strong class="text-green-600">Otomatisasi/Skalabilitas:</strong> Menggunakan teknologi untuk mempercepat proses (misalnya, otomatisasi *deployment* server) sehingga mampu melayani lebih banyak pelanggan.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Sub-Materi 3.2: Perencanaan Keuangan Dasar -->
+                    <div class="bg-white p-4 rounded-xl border border-gray-200 shadow">
+                        <h4 class="font-bold text-gray-800 mb-2">Memahami Titik Impas (Break-Even Point - BEP)</h4>
+                        <p class="text-sm text-gray-600">BEP adalah titik di mana **total pendapatan = total biaya**. Penting untuk pengembangan karena menunjukkan kapan usaha mulai menghasilkan untung.</p>
+                        <div class="mt-2 text-center text-indigo-600 font-extrabold text-lg">
+                            $$BEP \text{ (Unit)} = \frac{\text{Biaya Tetap}}{\text{Harga Jual per Unit} - \text{Biaya Variabel per Unit}}$$
+                        </div>
+                        <p class="text-xs text-gray-500 mt-2">Contoh: Jika Biaya Tetap membuat aplikasi $10 juta, dan margin per lisensi $1 juta, maka perlu menjual 10 lisensi untuk mencapai BEP.</p>
+                    </div>
+
+                    <!-- Sub-Materi 3.3: Rencana Jangka Panjang -->
+                    <div class="bg-gray-100 p-4 rounded-xl border border-green-300">
+                        <h3 class="font-semibold text-lg text-green-800 mb-2">Menyusun Rencana Pengembangan Usaha (RPU)</h3>
+                        <p class="text-gray-700 text-sm">RPU adalah peta jalan untuk 1-3 tahun ke depan, mencakup:</p>
+                        <ol class="list-decimal list-inside mt-2 ml-4 text-gray-600 space-y-1 text-sm">
+                            <li>Target Penjualan Baru.</li>
+                            <li>Rencana Pengembangan Produk (Fitur v2.0).</li>
+                            <li>Kebutuhan Sumber Daya Manusia (Perekrutan tim support atau developer).</li>
+                            <li>Proyeksi Keuangan (Anggaran untuk riset dan pemasaran).</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- Akhir Konten Utama -->
+        
+        <!-- Footer -->
+        <footer class="text-center mt-8 p-4 text-sm text-gray-500">
+            &copy; Materi PKK TKJ - SMK Kelas XII. Belajar, Berkarya, Berwirausaha.
+        </footer>
+
+    </div>
+
+    <!-- JavaScript untuk Navigasi Tab -->
+    <script>
+        /**
+         * Fungsi untuk mengganti tampilan tab materi
+         * @param {string} tabName - ID dari tab konten yang akan ditampilkan
+         */
+        function switchTab(tabName) {
+            // 1. Sembunyikan semua konten tab
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+
+            // 2. Hapus kelas 'active' dari semua tombol tab
+            document.querySelectorAll('.tab-button').forEach(button => {
+                button.classList.remove('active');
+            });
+
+            // 3. Tampilkan konten tab yang dipilih
+            const selectedContent = document.getElementById(tabName);
+            if (selectedContent) {
+                selectedContent.classList.remove('hidden');
+            }
+
+            // 4. Tambahkan kelas 'active' ke tombol yang diklik
+            const clickedButton = document.querySelector(`.tab-button[onclick*="${tabName}"]`);
+            if (clickedButton) {
+                clickedButton.classList.add('active');
+            }
+        }
+
+        // Jalankan fungsi untuk memastikan tab pertama aktif saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', () => {
+            switchTab('pengujian');
+        });
+    </script>
+
+</body>
+</html>
